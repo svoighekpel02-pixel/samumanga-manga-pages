@@ -1,0 +1,15 @@
+{
+  "source": "story-loom-ai-69.zip",
+  "capabilities": [
+    {"capability":"code and routes","source":"archive","outcome":"migrate","status":"in_progress","next_action":"Import original experience and fix runtime errors"},
+    {"capability":"schema and authorization","source":"works and panels migrations","outcome":"migrate","status":"in_progress","next_action":"Apply owner-scoped Cloud schema"},
+    {"capability":"existing records","source":"no export bundled","outcome":"migrate","status":"pending","next_action":"Request CSV or JSON application records"},
+    {"capability":"auth identities","source":"no user export bundled","outcome":"migrate","status":"pending","next_action":"Request user IDs and emails; verified email linking and password setup await export"},
+    {"capability":"uploaded file bytes","source":"remote panel URLs and music pointers","outcome":"preserve","status":"in_progress","next_action":"Verify pointer assets and request any original stored file bytes"},
+    {"capability":"external providers","source":"MangaDex, WEBTOON, Microsoft Edge TTS","outcome":"preserve","status":"in_progress","next_action":"Verify safe read and speech paths"},
+    {"capability":"public endpoints","source":"/api/img","outcome":"preserve","status":"in_progress","next_action":"Retain path with safe image fetching"},
+    {"capability":"callbacks webhooks schedules secrets","source":"none detected in application call sites","outcome":"not_applicable","status":"verified","next_action":"None"},
+    {"capability":"YouTube publication","source":"source placeholder; no OAuth implementation","outcome":"preserve","status":"pending","next_action":"Original app also requires YouTube setup"},
+    {"capability":"cutover and verification","source":"unpublished app","outcome":"migrate","status":"pending","next_action":"Verify preview workflows; publish only when requested"}
+  ]
+}
